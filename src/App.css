@@ -1,0 +1,67 @@
+.course-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* รองรับมือถือให้แถวแตกบ้าง */
+  justify-content: center; /* จัดกึ่งกลางเมื่อแถวแตก */
+}
+
+.course-form input[type="text"],
+.course-form input[type="number"],
+.course-form select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #7aa7c7; /* สีฟ้าพาสเทลอ่อน */
+  font-size: 16px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-form input[type="text"]:focus,
+.course-form input[type="number"]:focus,
+.course-form select:focus {
+  border-color: #41729F; /* สีฟ้าเข้ม */
+  box-shadow: 0 0 5px #41729F44;
+  outline: none;
+}
+
+.course-form input[type="text"] {
+  width: 180px;
+  min-width: 140px;
+}
+
+.course-form input[type="number"] {
+  width: 70px;
+  text-align: center;
+  min-width: 60px;
+}
+
+.course-form select {
+  width: 60px;
+  cursor: pointer;
+  min-width: 60px;
+  background-color: #D7E9F7; /* พื้นหลังฟ้าพาสเทลอ่อน */
+  border: 1.5px solid #7aa7c7;
+}
+
+.course-form button {
+  background-color: #7aa7c7; /* ฟ้าพาสเทลเข้ม */
+  border: none;
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  min-width: 90px;
+}
+
+.course-form button:hover {
+  background-color: #41729F; /* ฟ้าเข้มกว่า */
+  box-shadow: 0 4px 10px #41729F88;
+}
