@@ -1,6 +1,6 @@
 // CounterInc.tsx 
 
-import { useCounterStore } from "../store/couterStore"; 
+import { useCounterStore } from "../store/counterStore"; 
 
  
 
